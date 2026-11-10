@@ -1,0 +1,87 @@
+body {
+  min-width: 1100px;
+  max-width: 1600px;
+  margin: 0 auto;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+}
+.header {
+  background-color: #ffffff;
+  background-image: url(background_header.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 720px;
+  max-height: 800px;
+  height: 100vh;
+  position: relative;
+  padding: 30px 80px 40px;
+  display: flex;
+  flex-direction: column;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 183px;
+}
+.logo {
+  width: 105px;
+  height: 39px;
+  position: relative;
+  left: -50px;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+}
+.nav-link {
+  color: black;
+  text-decoration: none;
+}
+.header-title {
+  max-width: 709px;
+  margin-bottom: 28px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 58px;
+  line-height: 72px;
+  letter-spacing: -1px;
+}
+.span-accent {
+  font-family: "Noto Serif";
+  font-style: italic;
+  font-weight: normal;
+  font-size: 58px;
+  line-height: 72px;
+  color: #ff976b;
+}
+.header-description {
+  max-width: 683px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: normal;
+  font-size: 20px;
+  line-height: 30px;
+}
+.header-image {
+  position: absolute;
+  width: 646px;
+  height: 568px;
+  top: 124px;
+  right: 5px;
+}
+.header-info {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  color: #6f6f6f;
+}
