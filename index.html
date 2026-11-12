@@ -49,10 +49,35 @@
         <p class="info-text">Avenida del Éxito 200, Ciudad Triple Peaks</p>
       </div>
     </header>
-    <main class="content"></main>
+    <main class="content">
+       <section id="Reserva">
+        <h2 class="section-title">Reservar una mesa</h2>
+        <form class="reservation">
+          <label for="name">Nombre:</label>
+          <input type="text" id="name" name="name" required />
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="_replyto" required />
+          <label for="date">Fecha de la reserva:</label>
+          <input type="date" id="date" name="date" required />
+          <label for="time">Hora de la reserva:</label>
+          <input type="time" id="time" name="time" required />
+          <label for="guests">Número de invitados:</label>
+          <input
+            type="number"
+            id="guests"
+            name="guests"
+            min="1"
+            max="20"
+            required
+          />
+         <label for="terms"><input type="checkbox" id="terms" name="terms" required /> Acepto los términos de uso</label>
+          <button type="submit">Reservar una mesa</button>
+          <div class="circle"></div>
+       </section>
+    </main>
     <footer class="footer">
       <section id="Contactos"></section>
-      <section id="Reserva"></section>
+      </section>
     </footer>
   </body>
 </html>
