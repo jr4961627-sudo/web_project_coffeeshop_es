@@ -86,30 +86,29 @@ body {
   color: #6f6f6f;
 }
 .reservation {
-   background-color: #FFD6C5;
-   background-image: url(../images/background_reservation.svg);
-   background-repeat: no-repeat;
-   background-position: center;
-   background-size: cover;
-   padding: 100px 0px 120px 0px;
-   display: flex;
-   flex-direction: column;
-   align-items: center;
-   position: relative;
-
+  background-color: #ffd6c5;
+  background-image: url(../images/background_reservation.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 100px 0px 120px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
 }
 .section-title {
-font-family: "Inter";
-font-style: normal;
-font-weight: 500;
-font-size: 44px;
-line-height: 52px;
-text-align: center;
-margin:auto;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 52px;
+  text-align: center;
+  margin: auto;
 }
 .reservation form {
- max-width: 385px;
- margin-top: 80px;
+  max-width: 385px;
+  margin-top: 80px;
 }
 .reservation form input {
   width: 100%;
@@ -118,12 +117,11 @@ margin:auto;
   border: 1px solid #ccc;
   border-radius: 4px;
   box-sizing: border-box;
-
 }
 .reservation form button {
   width: 100%;
   padding: 10px;
-  background-color: #E96E3A;
+  background-color: #e96e3a;
   color: white;
   border: none;
   border-radius: 4px;
@@ -132,24 +130,71 @@ margin:auto;
 .reservation form button:hover {
   opacity: 0.7;
 }
-.reservation form input{
-  border radius: 2px;
+.reservation form input {
+  border-radius: 2px;
 }
 .reservation form input[type="checkbox"] {
   border-radius: 2px;
 }
+
+.footer {
+  background-color: #d35722;
+  color: white;
+  padding: 60px 80px;
+  position: relative;
+  overflow: hidden;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  z-index: 1;
+}
+.copyright {
+  margin-top: 100px;
+}
 .circle {
-  width: 250px
-  height: 250px;
-  position: absolute;
-  z-index: -1;
   background-color: #e96e3a;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  position: absolute;
+  top: -128px;
+  left: -44px;
+  z-index: 0;
 }
-.circle :nth-child(1) {
-  top: 150px;
-  left: 500px;
+.footer-logo {
+  z-index: 1;
 }
-.circle :nth-child(2) {
-  top: 200px;
-  right: 50px;
+.social-text {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 20px;
+  margin-bottom: 20px;
+  text-align: right;
+}
+.social-links {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 20px;
+  gap: 16px;
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+}
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.social-link img {
+  width: 16px;
+  height: 16px;
+}
+.social-link a {
+  color: white;
+  text-decoration: none;
 }
