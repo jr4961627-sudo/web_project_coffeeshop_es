@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <title>Triple Esspreso</title>
+    <title>Triple Espresso</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="stylesheet" href="styles/normalize.css" />
@@ -20,11 +20,11 @@
         <img
           class="logo"
           src="images/logo_coffeeshop_dark.svg"
-          alt="Icono de la marca"
+          alt="Logotipo de Triple Espresso"
         />
         <ul class="nav-links">
-          <li><a class="nav-link" href="#Reserva">Reservar una mesa</a></li>
-          <li><a class="nav-link" href="#Contactos">Contactos</a></li>
+          <li><a class="nav-link" href="#reserva">Reservar una mesa</a></li>
+          <li><a class="nav-link" href="#contactos">Contactos</a></li>
         </ul>
       </nav>
       <h1 class="header-title">
@@ -38,7 +38,7 @@
       <img
         class="header-image"
         src="images/inside_coffee_shop.png"
-        alt="Imagen de la cafeteria"
+        alt="Interior de la cafetería"
       />
       <div class="header-info">
         <div class="header-hours">
@@ -49,46 +49,111 @@
         <p class="info-text">Avenida del Éxito 200, Ciudad Triple Peaks</p>
       </div>
     </header>
+
     <main class="content">
-       <section  class="reservation" id="Reserva">
+      <section class="reservation" id="reserva">
         <h2 class="section-title">Reservar una mesa</h2>
-        <form>
-          <label for="name">Nombre:</label>
-          <input type="text" id="name" name="name" required />
-          <label for="email">Correo electrónico:</label>
-          <input type="email" id="email" name="_replyto" required />
-          <label for="date">Fecha de la reserva:</label>
-          <input type="date" id="date" name="date" required />
-          <label for="time">Hora de la reserva:</label>
-          <input type="time" id="time" name="time" required />
-          <label for="guests">Número de invitados:</label>
-          <input
-            type="number"
-            id="guests"
-            name="guests"
-            min="1"
-            max="20"
-            required
-          />
-         <label for="terms"><input type="checkbox" id="terms" name="terms" required /> Acepto los términos de uso</label>
-          <button type="submit">Reservar una mesa</button>
-       </section>
-    </main>
-    <footer class="footer">
-      <section id="Contactos">
-        <div class="footer-content">
-          <img class="footer-logo" src="images/logo_coffeeshop_light.svg" alt="">
-          <div>
-            <p class="social-text">Redes sociales</p>
-            <ul class="social-links">
-              <li class="social-link"> <img src="images/facebook_white.svg" alt=""><a href="#">Facebook</a></li>
-              <li class="social-link"><img src="images/instagram_white.svg" alt=""><a href="#">Instagram</a></li>
-            </ul>
-          </div>
-        </div>
-         <p class="copyright">© 2026 Tu nombre</p>
-          <div class="circle"></div>
+        <form class="reservation-form">
+          <fieldset class="reservation-fieldset">
+            <label class="reservation-label" for="name">Nombre*</label>
+            <input
+              class="reservation-input"
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Nombre"
+              required
+            />
+
+            <label class="reservation-label" for="guests"
+              >Número de invitados*</label
+            >
+            <input
+              class="reservation-input"
+              type="number"
+              id="guests"
+              name="guests"
+              min="1"
+              max="8"
+              placeholder="1-8"
+              required
+            />
+
+            <label class="reservation-label" for="datetime"
+              >Fecha y hora*</label
+            >
+            <input
+              class="reservation-input"
+              type="datetime-local"
+              id="datetime"
+              name="datetime"
+              required
+            />
+
+            <label class="reservation-label" for="email"
+              >Correo electrónico*</label
+            >
+            <input
+              class="reservation-input"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="email@email.com"
+              required
+            />
+
+            <label class="reservation-label reservation-label_type_checkbox">
+              <input
+                class="reservation-checkbox"
+                type="checkbox"
+                name="terms"
+                required
+              />
+              Acepto los términos de uso
+            </label>
+          </fieldset>
+          <button class="reservation-button" type="submit">
+            Reservar una mesa
+          </button>
+        </form>
       </section>
+    </main>
+
+    <footer class="footer" id="contactos">
+      <div class="footer-content">
+        <img
+          class="footer-logo"
+          src="images/logo_coffeeshop_light.svg"
+          alt="Logotipo de Triple Espresso"
+        />
+        <div class="social">
+          <p class="social-text">Redes sociales</p>
+          <ul class="social-links">
+            <li class="social-item">
+              <a class="social-link" href="#">
+                <img
+                  class="social-icon"
+                  src="images/facebook_white.svg"
+                  alt="Icono de Facebook"
+                />
+                Facebook
+              </a>
+            </li>
+            <li class="social-item">
+              <a class="social-link" href="#">
+                <img
+                  class="social-icon"
+                  src="images/instagram_white.svg"
+                  alt="Icono de Instagram"
+                />
+                Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Jesús</p>
+      <div class="circle"></div>
     </footer>
   </body>
 </html>
