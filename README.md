@@ -29,3 +29,7 @@ Sitio de una sola página que presenta la cafetería y permite reservar una mesa
 - Agregar las secciones de menú y recetas de la cafetería.
 - Conectar el formulario a un servicio real para recibir las reservas.
 - Personalizar el estilo de la casilla de verificación con `check.svg`.
+
+## Enlace a GitHub Pages
+
+https://jr4961627-sudo.github.io/web_project_coffeeshop_es/
